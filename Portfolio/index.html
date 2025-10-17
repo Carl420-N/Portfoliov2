@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carl Niño Lloyd B. Magtibay — Front-End Developer</title>
+  <meta name="description" content="Carl Niño Lloyd B. Magtibay — Junior Front-End Developer skilled in HTML, CSS, and JavaScript. Passionate about creating clean, responsive, and user-friendly websites.">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" role="navigation" aria-label="Main navigation">
+      <a class="brand" href="#home">Carl Niño Lloyd B. Magtibay Portfolio</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-list" id="primaryNav">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero-inner reveal">
+        <div class="hero-text">
+          <h1>Creative Front-End Developer<br /><span class="accent">Designing with Code, Crafting with Passion</span></h1>
+          <p class="lead">I’m a Front-End Developer with a passion for creating clean, responsive, and user-friendly web interfaces. I enjoy turning design concepts into interactive experiences using HTML, CSS,JavaScript and React. I’m constantly learning and exploring new technologies to improve both the functionality of my projects. My goal is to craft intuitive digital experiences that are not only visually appealing but also deliver great performance and accessibility across all devices.</p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#projects">View My Work</a>
+            <a class="btn-ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-photo" aria-hidden="false">
+          <img src="Carl.jpg" alt="Profile photo of Carl Niño Lloyd B. Magtibay" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT + SKILLS -->
+<section id="about" class="about container reveal">
+  <div class="about-skills-grid">
+    <!-- About Text -->
+    <div class="about-text">
+      <h2>About</h2>
+      <p>I’m an aspiring front-end developer with a deep interest in modern web design. I enjoy blending creativity and technology to build websites that not only look great but also feel seamless to use. My journey involves mastering the fundamentals of HTML, CSS, JavaScript, and React, while also exploring animation, UI/UX design, and responsive layouts. I aim to craft meaningful digital experiences that leave a lasting impression.</p>
+    </div>
+
+    <!-- Skills Card -->
+    <div class="skills-card" aria-labelledby="skillsHeading">
+      <h3 id="skillsHeading">Skills</h3>
+      <ul class="skills-list" role="list">
+        <li>
+          <div class="skill-meta">
+            <span>HTML</span>
+            <span class="skill-percent">95%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width:95%" aria-hidden="true"></div></div>
+        </li>
+        <li>
+          <div class="skill-meta">
+            <span>CSS</span>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+        </li>
+        <li>
+          <div class="skill-meta">
+            <span>JavaScript</span>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+        </li>
+        <li>
+          <div class="skill-meta">
+            <span>React</span>
+            <span class="skill-percent">82%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects container reveal">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>My latest front-end creations — click any project to explore!</p>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <a href="https://carls-banana-chips.vercel.app/" target="_blank" rel="noopener" class="project-card-link">
+          <article class="project-card" data-category="web" tabindex="0" aria-labelledby="p1-title">
+            <img src="Carl's Banana Chips.png" alt="Carl's Banana Chips Website Preview" />
+            <div class="project-body">
+              <h3 id="p1-title">Carl's Banana Chips</h3>
+              <p>Full-featured online store with account sign-up, cart, and checkout.</p>
+              <div class="badges">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <span>View Project →</span>
+              </div>
+            </div>
+          </article>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="https://puzzle-game-ten-tawny.vercel.app/" target="_blank" rel="noopener" class="project-card-link">
+          <article class="project-card" data-category="web" tabindex="0" aria-labelledby="p2-title">
+            <img src="Brain Storming.jpg" alt="Puzzle Game Screenshot" />
+            <div class="project-body">
+              <h3 id="p2-title">Puzzle Game</h3>
+              <p>A fun and interactive browser puzzle game built with JavaScript.</p>
+              <div class="badges">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <span>View Project →</span>
+              </div>
+            </div>
+          </article>
+        </a>
+
+        <!-- Project 3 -->
+        <a href="https://tourism-seven-zeta.vercel.app/" target="_blank" rel="noopener" class="project-card-link">
+          <article class="project-card" data-category="web" tabindex="0" aria-labelledby="p3-title">
+            <img src="Mabini_Batangas_seal_logo.png" alt="Mabini Tourism Website Screenshot" />
+            <div class="project-body">
+              <h3 id="p3-title">Mabini Tourism Website</h3>
+              <p>Tourism website promoting the natural beauty and culture of Mabini, Batangas.</p>
+              <div class="badges">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <span>View Project →</span>
+              </div>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+<section id="contact" class="contact container reveal">
+  <div class="section-head">
+    <h2>Contact</h2>
+    <p>Interested in collaborating? Send me a message or reach out on social.</p>
+  </div>
+
+  <div class="contact-grid">
+    <!-- Contact Form -->
+    <form id="contactForm" class="contact-form" aria-label="Contact form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+
+    <!-- Contact Info + Map -->
+    <div class="contact-info-map">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <div class="socials">
+          <a href="https://github.com/Carl420-N" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:carlmagtibay420@gmail.com" target="_blank" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.facebook.com/share/1PvdpLRMgH/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/claudeeeeeeeeeeeee?igsh=MXBub2VoNTdnYTJpcQ==" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@claud3123?_t=ZS-90bx4IhCUro&_r=1" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div id="mapContainer">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.717960969773!2d120.9427!3d13.7404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cbdd16a7bdbb%3A0x8e26c2c6b49e6f9!2sPulong%20Balibaguhan%2C%20Mabini%2C%20Batangas!5e0!3m2!1sen!2sph!4v1696352200000!5m2!1sen!2sph"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>© <span id="year"></span> Carl Niño Lloyd B. Magtibay.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
